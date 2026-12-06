@@ -4,13 +4,13 @@
 
 **Developed by Maya Safadi | December 2026**
 
-This synthetic vocal app is an experimental vocal synthesis application that transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
+This synthetic vocal app transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
 
 ## Motivation
 
 As a vocal arranger and producer, I frequently encounter limitations in conventional notation playback. Although existing tools accurately reproduce pitch and rhythm, they often fail to represent the articulation, phrasing, timbre and expressive interactions essential to vocal music.
 
-ScoreVoice investigates how these musical characteristics can be computationally modelled directly from a score.
+This app investigates how these musical characteristics can be computationally modelled directly from a score.
 
 ## Core features
 
