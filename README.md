@@ -4,7 +4,7 @@
 
 **Developed by Maya Safadi | December 2026**
 
-ScoreVoice is an experimental vocal synthesis application that transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
+This synthetic vocal app is an experimental vocal synthesis application that transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
 
 ## Motivation
 
@@ -95,7 +95,7 @@ python -m streamlit run scorevoice_app.py
 
 ## Current limitations
 
-ScoreVoice is a research prototype rather than a production-ready vocal instrument. Its current limitations include naturalness of consonant articulation, phonetic alignment, individual vocal identity and the interpretation of complex musical notation.
+This app is a research prototype rather than a production-ready vocal instrument. Its current limitations include naturalness of consonant articulation, phonetic alignment, individual vocal identity and the interpretation of complex musical notation.
 
 Cross-score testing remains preliminary. The synthesis engine is primarily rule-based and does not employ a trained neural singing-voice model.
 
@@ -116,4 +116,4 @@ The development process, experimental results and limitations are documented sep
 
 ## Project status
 
-Experimental working prototype — December 2026.
+Experimental working prototype - December 2026.
