@@ -12,6 +12,10 @@ As a vocal arranger and producer, I frequently encounter limitations in conventi
 
 This app investigates how these musical characteristics can be computationally modelled directly from a score.
 
+## Test Runs
+
+https://drive.google.com/drive/folders/1YMpVYcgS7iU3Nf-50fLJfpmhXKu5pixo?usp=drive_link
+
 ## Core features
 
 - MusicXML score interpretation
@@ -117,3 +121,5 @@ The development process, experimental results and limitations are documented sep
 ## Project status
 
 Experimental working prototype - December 2026.
+
+
