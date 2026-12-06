@@ -1,10 +1,10 @@
-# ScoreVoice
+# Vocal synthesis app
 
 ### Score-driven expressive vocal synthesis
 
 **Developed by Maya Safadi | December 2026**
 
-This synthetic vocal app transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
+This vocal synthesis app transforms symbolic musical scores into expressive, multi-part vocal performances using acoustic modelling, digital signal processing and rule-based performance generation.
 
 ## Motivation
 
